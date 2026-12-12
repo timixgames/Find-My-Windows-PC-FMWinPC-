@@ -1,3 +1,15 @@
+# This project is no longer maintained, BUT I have a new version of it, rewritten in C#. The repository is called reCon.
+# Этот проект больше не поддерживается, НО, у меня есть новая версия этого проекта, переписанная на C#. Репозиторий называется reCon.
+# 
+
+
+
+
+
+
+
+
+
 
 
 
